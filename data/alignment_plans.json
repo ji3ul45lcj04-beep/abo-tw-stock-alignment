@@ -1321,7 +1321,7 @@
       "rearm": true
     },
     "2254.TW": {
-      "created_date": "2026-12-06",
+      "created_date": "2026-12-07",
       "levels": {
         "suggested_buy": 109.5,
         "warning_line": 109.5,
@@ -1333,7 +1333,7 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "rearm": false
     },
     "2849.TW": {
@@ -3369,7 +3369,7 @@
       "rearm": true
     },
     "3605.TW": {
-      "created_date": "2026-12-06",
+      "created_date": "2026-12-07",
       "levels": {
         "suggested_buy": 113.5,
         "warning_line": 113.5,
@@ -3381,7 +3381,7 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "rearm": false
     },
     "6226.TW": {
@@ -4057,7 +4057,7 @@
       "rearm": true
     },
     "6697.TWO": {
-      "created_date": "2026-12-06",
+      "created_date": "2026-12-07",
       "levels": {
         "suggested_buy": 60.0,
         "warning_line": 60.0,
@@ -4069,7 +4069,7 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "rearm": false
     },
     "6751.TWO": {
@@ -4089,7 +4089,7 @@
       "rearm": true
     },
     "6690.TWO": {
-      "created_date": "2026-12-06",
+      "created_date": "2026-12-07",
       "levels": {
         "suggested_buy": 213.0,
         "warning_line": 213.0,
@@ -4101,11 +4101,11 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "rearm": false
     },
     "9949.TWO": {
-      "created_date": "2026-12-06",
+      "created_date": "2026-12-07",
       "levels": {
         "suggested_buy": 24.0,
         "warning_line": 24.0,
@@ -4117,7 +4117,7 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "rearm": false
     }
   },
