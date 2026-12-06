@@ -4107,10 +4107,10 @@
     "9949.TWO": {
       "created_date": "2026-12-06",
       "levels": {
-        "suggested_buy": 24.05,
-        "warning_line": 24.05,
-        "stop_loss": 23.3,
-        "tp1": 24.8,
+        "suggested_buy": 24.0,
+        "warning_line": 24.0,
+        "stop_loss": 23.25,
+        "tp1": 24.6,
         "tp2": 25.25,
         "tp3": 25.75
       },
