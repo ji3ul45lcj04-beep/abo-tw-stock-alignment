@@ -1321,7 +1321,7 @@
       "rearm": true
     },
     "2254.TW": {
-      "created_date": "2026-12-08",
+      "created_date": "2026-12-09",
       "levels": {
         "suggested_buy": 110.5,
         "warning_line": 111.0,
@@ -1333,7 +1333,7 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "rearm": false
     },
     "2849.TW": {
@@ -1781,7 +1781,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-11-03",
       "highest_tp": 0,
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "rearm": false
     },
     "1595.TWO": {
@@ -2405,7 +2405,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-15",
       "highest_tp": 0,
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "rearm": true
     },
     "1301.TW": {
@@ -4089,7 +4089,7 @@
       "rearm": true
     },
     "6690.TWO": {
-      "created_date": "2026-12-08",
+      "created_date": "2026-12-09",
       "levels": {
         "suggested_buy": 224.5,
         "warning_line": 228.5,
@@ -4101,11 +4101,11 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "rearm": false
     },
     "9949.TWO": {
-      "created_date": "2026-12-08",
+      "created_date": "2026-12-09",
       "levels": {
         "suggested_buy": 24.15,
         "warning_line": 24.25,
@@ -4117,11 +4117,11 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "rearm": false
     },
     "2471.TW": {
-      "created_date": "2026-12-08",
+      "created_date": "2026-12-09",
       "levels": {
         "suggested_buy": 68.0,
         "warning_line": 69.3,
@@ -4133,7 +4133,7 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "rearm": false
     }
   },
