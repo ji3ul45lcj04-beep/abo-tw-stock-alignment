@@ -1321,19 +1321,19 @@
       "rearm": true
     },
     "2254.TW": {
-      "created_date": "2026-12-23",
+      "created_date": "2026-12-24",
       "levels": {
-        "suggested_buy": 124.0,
+        "suggested_buy": 123.5,
         "warning_line": 124.5,
         "stop_loss": 111.0,
-        "tp1": 137.0,
-        "tp2": 150.0,
-        "tp3": 163.0
+        "tp1": 136.0,
+        "tp2": 148.5,
+        "tp3": 161.0
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "rearm": false
     },
     "2849.TW": {
@@ -1781,7 +1781,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-11-03",
       "highest_tp": 0,
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "rearm": false
     },
     "1595.TWO": {
@@ -3449,19 +3449,19 @@
       "rearm": false
     },
     "6199.TWO": {
-      "created_date": "2026-12-23",
+      "created_date": "2026-12-24",
       "levels": {
-        "suggested_buy": 179.5,
+        "suggested_buy": 179.0,
         "warning_line": 180.0,
         "stop_loss": 165.0,
-        "tp1": 194.0,
-        "tp2": 208.5,
-        "tp3": 223.0
+        "tp1": 193.0,
+        "tp2": 207.0,
+        "tp3": 221.0
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "rearm": false
     },
     "6590.TWO": {
@@ -3833,19 +3833,19 @@
       "rearm": true
     },
     "1232.TW": {
-      "created_date": "2026-12-23",
+      "created_date": "2026-12-24",
       "levels": {
-        "suggested_buy": 170.0,
+        "suggested_buy": 169.0,
         "warning_line": 171.0,
         "stop_loss": 163.0,
-        "tp1": 177.0,
-        "tp2": 182.5,
-        "tp3": 191.0
+        "tp1": 175.0,
+        "tp2": 181.0,
+        "tp3": 187.0
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "rearm": false
     },
     "1569.TWO": {
@@ -4105,67 +4105,67 @@
       "rearm": true
     },
     "5523.TWO": {
-      "created_date": "2026-12-23",
+      "created_date": "2026-12-24",
       "levels": {
-        "suggested_buy": 33.25,
+        "suggested_buy": 32.75,
         "warning_line": 33.6,
         "stop_loss": 31.2,
-        "tp1": 35.3,
-        "tp2": 36.9,
-        "tp3": 39.4
+        "tp1": 34.0,
+        "tp2": 35.85,
+        "tp3": 36.9
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "rearm": false
     },
     "8415.TWO": {
-      "created_date": "2026-12-23",
+      "created_date": "2026-12-24",
       "levels": {
-        "suggested_buy": 48.95,
+        "suggested_buy": 48.3,
         "warning_line": 49.4,
         "stop_loss": 43.45,
-        "tp1": 53.5,
-        "tp2": 59.9,
-        "tp3": 65.4
+        "tp1": 53.1,
+        "tp2": 57.9,
+        "tp3": 62.8
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "rearm": false
     },
     "6221.TWO": {
-      "created_date": "2026-12-23",
+      "created_date": "2026-12-24",
       "levels": {
-        "suggested_buy": 41.65,
+        "suggested_buy": 40.4,
         "warning_line": 42.5,
         "stop_loss": 36.45,
-        "tp1": 46.8,
-        "tp2": 52.0,
-        "tp3": 57.2
+        "tp1": 44.3,
+        "tp2": 47.5,
+        "tp3": 52.2
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "rearm": false
     },
     "1477.TW": {
-      "created_date": "2026-12-23",
+      "created_date": "2026-12-24",
       "levels": {
-        "suggested_buy": 266.5,
+        "suggested_buy": 263.0,
         "warning_line": 269.0,
         "stop_loss": 238.5,
-        "tp1": 294.5,
-        "tp2": 322.5,
-        "tp3": 350.5
+        "tp1": 283.5,
+        "tp2": 300.0,
+        "tp3": 336.5
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "rearm": false
     },
     "3022.TW": {
@@ -4185,35 +4185,51 @@
       "rearm": true
     },
     "5403.TWO": {
-      "created_date": "2026-12-23",
+      "created_date": "2026-12-24",
       "levels": {
-        "suggested_buy": 94.2,
+        "suggested_buy": 92.9,
         "warning_line": 95.1,
         "stop_loss": 89.6,
-        "tp1": 98.8,
-        "tp2": 103.0,
-        "tp3": 108.0
+        "tp1": 96.1,
+        "tp2": 99.5,
+        "tp3": 102.5
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "rearm": false
     },
     "2466.TW": {
-      "created_date": "2026-12-23",
+      "created_date": "2026-12-24",
       "levels": {
-        "suggested_buy": 378.0,
+        "suggested_buy": 367.5,
         "warning_line": 385.5,
         "stop_loss": 324.0,
-        "tp1": 432.0,
-        "tp2": 466.0,
-        "tp3": 540.0
+        "tp1": 411.0,
+        "tp2": 435.0,
+        "tp3": 466.0
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "rearm": false
+    },
+    "6140.TWO": {
+      "created_date": "2026-12-24",
+      "levels": {
+        "suggested_buy": 33.25,
+        "warning_line": 35.05,
+        "stop_loss": 29.05,
+        "tp1": 36.8,
+        "tp2": 41.65,
+        "tp3": 44.25
+      },
+      "status": "WAIT BUY",
+      "entry_date": null,
+      "highest_tp": 0,
+      "last_seen": "2026-12-24",
       "rearm": false
     }
   },
