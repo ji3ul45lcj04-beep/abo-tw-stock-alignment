@@ -630,7 +630,7 @@
       "status": "TP3 GET",
       "entry_date": "2026-09-24",
       "highest_tp": 3,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "3066.TWO": {
@@ -646,7 +646,7 @@
       "status": "TP3 GET",
       "entry_date": "2026-09-08",
       "highest_tp": 3,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true,
       "baseline_status": "ENTRY TOUCHED",
       "baseline_entry_date": "2026-09-08",
@@ -665,7 +665,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-09-08",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true,
       "baseline_status": "ENTRY TOUCHED",
       "baseline_entry_date": "2026-09-08",
@@ -684,7 +684,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-09-08",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true,
       "baseline_status": "ENTRY TOUCHED",
       "baseline_entry_date": "2026-09-08",
@@ -719,7 +719,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-09-08",
       "highest_tp": 1,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true,
       "baseline_status": "ENTRY TOUCHED",
       "baseline_entry_date": "2026-09-08",
@@ -738,7 +738,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-09-15",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "3631.TWO": {
@@ -754,7 +754,7 @@
       "status": "TP3 GET",
       "entry_date": "2026-09-08",
       "highest_tp": 3,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true,
       "baseline_status": "ENTRY TOUCHED",
       "baseline_entry_date": "2026-09-08",
@@ -773,7 +773,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-09-22",
       "highest_tp": 1,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "4413.TWO": {
@@ -805,7 +805,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-09-10",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "4939.TWO": {
@@ -821,7 +821,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-09-16",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "5321.TWO": {
@@ -837,7 +837,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-09-14",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "6021.TWO": {
@@ -853,7 +853,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-09-23",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "6532.TWO": {
@@ -869,7 +869,7 @@
       "status": "TP3 GET",
       "entry_date": "2026-09-11",
       "highest_tp": 3,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "6716.TWO": {
@@ -965,7 +965,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-09-14",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "1312.TW": {
@@ -997,7 +997,7 @@
       "status": "TP3 GET",
       "entry_date": "2026-09-15",
       "highest_tp": 3,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "2243.TW": {
@@ -1061,7 +1061,7 @@
       "status": "TP3 GET",
       "entry_date": "2026-09-24",
       "highest_tp": 3,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "5464.TWO": {
@@ -1077,7 +1077,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-10-12",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "6840.TWO": {
@@ -1093,7 +1093,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-07",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "1734.TW": {
@@ -1189,7 +1189,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-09-23",
       "highest_tp": 1,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "1314.TW": {
@@ -1237,7 +1237,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-01",
       "highest_tp": 1,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "6240.TWO": {
@@ -1253,7 +1253,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-11-11",
       "highest_tp": 1,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "2516.TW": {
@@ -1317,39 +1317,39 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-08",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "2254.TW": {
-      "created_date": "2026-12-31",
+      "created_date": "2027-01-01",
       "levels": {
-        "suggested_buy": 130.5,
+        "suggested_buy": 132.0,
         "warning_line": 132.0,
         "stop_loss": 116.5,
-        "tp1": 144.5,
-        "tp2": 158.5,
-        "tp3": 172.5
+        "tp1": 146.5,
+        "tp2": 163.0,
+        "tp3": 178.5
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "rearm": false
     },
     "2849.TW": {
-      "created_date": "2026-12-31",
+      "created_date": "2027-01-01",
       "levels": {
-        "suggested_buy": 18.3,
+        "suggested_buy": 18.5,
         "warning_line": 18.5,
         "stop_loss": 16.85,
-        "tp1": 19.75,
-        "tp2": 21.2,
-        "tp3": 22.65
+        "tp1": 20.0,
+        "tp2": 21.75,
+        "tp3": 23.4
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "rearm": false
     },
     "3532.TW": {
@@ -1413,7 +1413,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-10-15",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "6617.TWO": {
@@ -1509,7 +1509,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-07",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "3434.TWO": {
@@ -1525,7 +1525,7 @@
       "status": "TP3 GET",
       "entry_date": "2026-10-05",
       "highest_tp": 3,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "6016.TWO": {
@@ -1541,7 +1541,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-16",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "6173.TWO": {
@@ -1557,7 +1557,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-10-22",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "1560.TW": {
@@ -1765,7 +1765,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-11-03",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "1595.TWO": {
@@ -1781,7 +1781,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-07",
       "highest_tp": 2,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "4577.TWO": {
@@ -1797,7 +1797,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-10-13",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "2413.TW": {
@@ -1861,7 +1861,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-16",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "6603.TWO": {
@@ -1877,7 +1877,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-13",
       "highest_tp": 1,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "1710.TW": {
@@ -1941,7 +1941,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-19",
       "highest_tp": 1,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "5864.TWO": {
@@ -1957,7 +1957,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-21",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "8109.TWO": {
@@ -2005,7 +2005,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-08",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "3287.TWO": {
@@ -2021,7 +2021,7 @@
       "status": "TP3 GET",
       "entry_date": "2026-10-07",
       "highest_tp": 3,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "3339.TWO": {
@@ -2037,7 +2037,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-07",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "8040.TWO": {
@@ -2069,7 +2069,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-20",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "2241.TW": {
@@ -2133,7 +2133,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-10-15",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "6207.TWO": {
@@ -2149,7 +2149,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-16",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "2527.TW": {
@@ -2229,7 +2229,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-16",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "3114.TWO": {
@@ -2245,7 +2245,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-27",
       "highest_tp": 1,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "8289.TWO": {
@@ -2261,7 +2261,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-20",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "2103.TW": {
@@ -2325,7 +2325,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-22",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "5483.TWO": {
@@ -2373,7 +2373,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-10-30",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "6654.TWO": {
@@ -2389,7 +2389,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-15",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "1301.TW": {
@@ -2533,7 +2533,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-12",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "6620.TWO": {
@@ -2549,7 +2549,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-20",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "3653.TW": {
@@ -2613,7 +2613,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-10-13",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "3268.TWO": {
@@ -2629,7 +2629,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-22",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "3623.TWO": {
@@ -2645,7 +2645,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-14",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "6894.TWO": {
@@ -2661,7 +2661,7 @@
       "status": "TP3 GET",
       "entry_date": "2026-10-19",
       "highest_tp": 3,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "4807.TW": {
@@ -2725,7 +2725,7 @@
       "status": "TP3 GET",
       "entry_date": "2026-10-27",
       "highest_tp": 3,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "5228.TWO": {
@@ -2741,7 +2741,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-10-19",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "6127.TWO": {
@@ -2757,7 +2757,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-19",
       "highest_tp": 1,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "6187.TWO": {
@@ -2773,23 +2773,23 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-16",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "8050.TWO": {
-      "created_date": "2026-12-31",
+      "created_date": "2027-01-01",
       "levels": {
-        "suggested_buy": 62.2,
-        "warning_line": 64.3,
-        "stop_loss": 57.4,
-        "tp1": 67.0,
-        "tp2": 69.4,
-        "tp3": 75.1
+        "suggested_buy": 65.5,
+        "warning_line": 65.5,
+        "stop_loss": 58.1,
+        "tp1": 72.9,
+        "tp2": 80.3,
+        "tp3": 87.6
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "rearm": false
     },
     "1315.TW": {
@@ -2933,7 +2933,7 @@
       "status": "ORDER UNKNOWN",
       "entry_date": "2026-11-03",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "2484.TW": {
@@ -2981,7 +2981,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-19",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "2609.TW": {
@@ -3029,7 +3029,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-22",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "4542.TWO": {
@@ -3045,7 +3045,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-27",
       "highest_tp": 1,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "4706.TWO": {
@@ -3061,7 +3061,7 @@
       "status": "TP1 GET",
       "entry_date": "2026-11-06",
       "highest_tp": 1,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "5230.TWO": {
@@ -3077,7 +3077,7 @@
       "status": "TP3 GET",
       "entry_date": "2026-10-30",
       "highest_tp": 3,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "6179.TWO": {
@@ -3093,7 +3093,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-30",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "7556.TWO": {
@@ -3109,7 +3109,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-22",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "1776.TW": {
@@ -3189,7 +3189,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-21",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "3265.TWO": {
@@ -3205,7 +3205,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-22",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "3624.TWO": {
@@ -3221,7 +3221,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-22",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "3016.TW": {
@@ -3433,19 +3433,19 @@
       "rearm": false
     },
     "6199.TWO": {
-      "created_date": "2026-12-31",
+      "created_date": "2027-01-01",
       "levels": {
-        "suggested_buy": 182.5,
-        "warning_line": 183.5,
-        "stop_loss": 169.0,
-        "tp1": 196.0,
-        "tp2": 209.5,
-        "tp3": 223.0
+        "suggested_buy": 184.0,
+        "warning_line": 184.0,
+        "stop_loss": 169.5,
+        "tp1": 198.5,
+        "tp2": 213.0,
+        "tp3": 227.5
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "rearm": false
     },
     "6590.TWO": {
@@ -3461,7 +3461,7 @@
       "status": "TP3 GET",
       "entry_date": "2026-11-09",
       "highest_tp": 3,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": false
     },
     "1459.TW": {
@@ -3561,19 +3561,19 @@
       "rearm": true
     },
     "6782.TW": {
-      "created_date": "2026-12-31",
+      "created_date": "2027-01-01",
       "levels": {
-        "suggested_buy": 328.0,
+        "suggested_buy": 336.5,
         "warning_line": 336.5,
         "stop_loss": 300.5,
-        "tp1": 351.5,
-        "tp2": 367.5,
-        "tp3": 410.5
+        "tp1": 367.5,
+        "tp2": 408.5,
+        "tp3": 444.5
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "rearm": false
     },
     "4556.TWO": {
@@ -3589,7 +3589,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-10-29",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "5465.TWO": {
@@ -3605,7 +3605,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-11-03",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "2305.TW": {
@@ -3733,7 +3733,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-11-03",
       "highest_tp": 2,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "4924.TWO": {
@@ -3749,7 +3749,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-11-03",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "6418.TWO": {
@@ -3765,7 +3765,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-11-03",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "2480.TW": {
@@ -3845,7 +3845,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-11-09",
       "highest_tp": 2,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "4720.TW": {
@@ -3925,7 +3925,7 @@
       "status": "STOP HIT / WAIT RESET",
       "entry_date": "2026-11-19",
       "highest_tp": 0,
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "rearm": true
     },
     "6150.TWO": {
@@ -4089,19 +4089,19 @@
       "rearm": true
     },
     "5523.TWO": {
-      "created_date": "2026-12-31",
+      "created_date": "2027-01-01",
       "levels": {
-        "suggested_buy": 32.65,
-        "warning_line": 33.35,
-        "stop_loss": 31.45,
-        "tp1": 33.8,
-        "tp2": 35.05,
-        "tp3": 36.2
+        "suggested_buy": 33.45,
+        "warning_line": 33.45,
+        "stop_loss": 31.5,
+        "tp1": 35.4,
+        "tp2": 36.9,
+        "tp3": 39.3
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "rearm": false
     },
     "8415.TWO": {
@@ -4114,11 +4114,11 @@
         "tp2": 57.9,
         "tp3": 62.3
       },
-      "status": "WAIT BUY",
+      "status": "CANCELLED / ALIGN LOST",
       "entry_date": null,
       "highest_tp": 0,
       "last_seen": "2026-12-31",
-      "rearm": false
+      "rearm": true
     },
     "6221.TWO": {
       "created_date": "2026-12-28",
@@ -4137,19 +4137,19 @@
       "rearm": true
     },
     "1477.TW": {
-      "created_date": "2026-12-31",
+      "created_date": "2027-01-01",
       "levels": {
-        "suggested_buy": 270.0,
+        "suggested_buy": 275.5,
         "warning_line": 275.5,
         "stop_loss": 246.5,
-        "tp1": 293.5,
-        "tp2": 317.0,
-        "tp3": 340.5
+        "tp1": 300.0,
+        "tp2": 333.5,
+        "tp3": 362.5
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "rearm": false
     },
     "3022.TW": {
@@ -4169,67 +4169,51 @@
       "rearm": true
     },
     "5403.TWO": {
-      "created_date": "2026-12-31",
+      "created_date": "2027-01-01",
       "levels": {
-        "suggested_buy": 95.5,
-        "warning_line": 97.9,
-        "stop_loss": 91.0,
-        "tp1": 100.0,
-        "tp2": 104.5,
-        "tp3": 109.0
+        "suggested_buy": 99.8,
+        "warning_line": 99.8,
+        "stop_loss": 91.8,
+        "tp1": 107.5,
+        "tp2": 115.0,
+        "tp3": 123.5
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "rearm": false
     },
     "4419.TWO": {
-      "created_date": "2026-12-31",
+      "created_date": "2027-01-01",
       "levels": {
-        "suggested_buy": 47.4,
-        "warning_line": 47.65,
-        "stop_loss": 45.95,
-        "tp1": 48.8,
-        "tp2": 49.95,
-        "tp3": 51.7
+        "suggested_buy": 48.05,
+        "warning_line": 48.05,
+        "stop_loss": 46.6,
+        "tp1": 49.4,
+        "tp2": 50.9,
+        "tp3": 51.8
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-31",
-      "rearm": false
-    },
-    "2466.TW": {
-      "created_date": "2026-12-31",
-      "levels": {
-        "suggested_buy": 380.5,
-        "warning_line": 398.5,
-        "stop_loss": 337.0,
-        "tp1": 416.0,
-        "tp2": 452.0,
-        "tp3": 477.0
-      },
-      "status": "WAIT BUY",
-      "entry_date": null,
-      "highest_tp": 0,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "rearm": false
     },
     "3596.TW": {
-      "created_date": "2026-12-31",
+      "created_date": "2027-01-01",
       "levels": {
-        "suggested_buy": 172.5,
+        "suggested_buy": 178.0,
         "warning_line": 178.0,
         "stop_loss": 155.5,
-        "tp1": 189.5,
-        "tp2": 200.0,
-        "tp3": 220.0
+        "tp1": 200.0,
+        "tp2": 220.0,
+        "tp3": 245.5
       },
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "rearm": false
     }
   },
@@ -5317,6 +5301,22 @@
         "entry_date": null,
         "highest_tp": 0,
         "last_seen": "2026-12-30",
+        "rearm": false
+      },
+      {
+        "created_date": "2026-12-31",
+        "levels": {
+          "suggested_buy": 380.5,
+          "warning_line": 398.5,
+          "stop_loss": 337.0,
+          "tp1": 416.0,
+          "tp2": 452.0,
+          "tp3": 477.0
+        },
+        "status": "WAIT BUY",
+        "entry_date": null,
+        "highest_tp": 0,
+        "last_seen": "2026-12-31",
         "rearm": false
       }
     ],
