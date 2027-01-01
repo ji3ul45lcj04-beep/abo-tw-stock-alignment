@@ -1321,7 +1321,7 @@
       "rearm": true
     },
     "2254.TW": {
-      "created_date": "2027-01-01",
+      "created_date": "2027-01-02",
       "levels": {
         "suggested_buy": 132.0,
         "warning_line": 132.0,
@@ -1333,11 +1333,11 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "rearm": false
     },
     "2849.TW": {
-      "created_date": "2027-01-01",
+      "created_date": "2027-01-02",
       "levels": {
         "suggested_buy": 18.5,
         "warning_line": 18.5,
@@ -1349,7 +1349,7 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "rearm": false
     },
     "3532.TW": {
@@ -2777,7 +2777,7 @@
       "rearm": true
     },
     "8050.TWO": {
-      "created_date": "2027-01-01",
+      "created_date": "2027-01-02",
       "levels": {
         "suggested_buy": 65.5,
         "warning_line": 65.5,
@@ -2789,7 +2789,7 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "rearm": false
     },
     "1315.TW": {
@@ -3433,7 +3433,7 @@
       "rearm": false
     },
     "6199.TWO": {
-      "created_date": "2027-01-01",
+      "created_date": "2027-01-02",
       "levels": {
         "suggested_buy": 184.0,
         "warning_line": 184.0,
@@ -3445,7 +3445,7 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "rearm": false
     },
     "6590.TWO": {
@@ -3561,7 +3561,7 @@
       "rearm": true
     },
     "6782.TW": {
-      "created_date": "2027-01-01",
+      "created_date": "2027-01-02",
       "levels": {
         "suggested_buy": 336.5,
         "warning_line": 336.5,
@@ -3573,7 +3573,7 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "rearm": false
     },
     "4556.TWO": {
@@ -4089,7 +4089,7 @@
       "rearm": true
     },
     "5523.TWO": {
-      "created_date": "2027-01-01",
+      "created_date": "2027-01-02",
       "levels": {
         "suggested_buy": 33.45,
         "warning_line": 33.45,
@@ -4101,7 +4101,7 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "rearm": false
     },
     "8415.TWO": {
@@ -4137,7 +4137,7 @@
       "rearm": true
     },
     "1477.TW": {
-      "created_date": "2027-01-01",
+      "created_date": "2027-01-02",
       "levels": {
         "suggested_buy": 275.5,
         "warning_line": 275.5,
@@ -4149,7 +4149,7 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "rearm": false
     },
     "3022.TW": {
@@ -4169,7 +4169,7 @@
       "rearm": true
     },
     "5403.TWO": {
-      "created_date": "2027-01-01",
+      "created_date": "2027-01-02",
       "levels": {
         "suggested_buy": 99.8,
         "warning_line": 99.8,
@@ -4181,11 +4181,11 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "rearm": false
     },
     "4419.TWO": {
-      "created_date": "2027-01-01",
+      "created_date": "2027-01-02",
       "levels": {
         "suggested_buy": 48.05,
         "warning_line": 48.05,
@@ -4197,11 +4197,11 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "rearm": false
     },
     "3596.TW": {
-      "created_date": "2027-01-01",
+      "created_date": "2027-01-02",
       "levels": {
         "suggested_buy": 178.0,
         "warning_line": 178.0,
@@ -4213,7 +4213,7 @@
       "status": "WAIT BUY",
       "entry_date": null,
       "highest_tp": 0,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "rearm": false
     }
   },
